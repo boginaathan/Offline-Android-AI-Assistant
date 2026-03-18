@@ -1,0 +1,52 @@
+# ── Gradle ────────────────────────────────────────────
+.gradle/
+build/
+gradle-app.setting
+!gradle-wrapper.jar
+.gradletasknamecache
+
+# ── Android Studio / IntelliJ IDEA ────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ── Local config (never commit) ───────────────────────
+local.properties
+
+
+# ── Crash / JVM error logs ────────────────────────────
+hs_err_pid*.log
+hs_err_pid*
+replay_pid*
+
+# ── APK / AAB build outputs ───────────────────────────
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# ── Keystore / signing (keep safe!) ───────────────────
+*.jks
+*.keystore
+keystore.properties
+
+# ── Gemma model file (too large for Git — 1.3 GB) ─────
+*.bin
+*.tflite
+app/src/main/assets/gemma-2b-it-cpu-int4.bin
+
+# ── Kotlin ────────────────────────────────────────────
+.kotlin/
+
+# ── OS files ──────────────────────────────────────────
+Thumbs.db
+Desktop.ini
+
+# ── others ──────────────────────────────────────────
+documents/
+documents
